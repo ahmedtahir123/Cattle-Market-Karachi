@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-neutral-200;
+  }
+
+  body {
+    @apply text-neutral-800 bg-gradient-to-br from-neutral-50 via-white to-primary-50/30;
+    @apply antialiased;
+    font-family: var(--font-body);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    line-height: 1.2;
+    @apply text-neutral-900;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .text-shadow-lg {
+    text-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  }
+
+  .glass {
+    @apply bg-white/80 backdrop-blur-md;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-hard hover:-translate-y-1;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-600 to-primary-500 bg-clip-text text-transparent;
+  }
+
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary-600 to-primary-500 text-white px-6 py-3 rounded-xl font-semibold;
+    @apply shadow-medium hover:shadow-hard transition-all duration-300 hover:scale-105;
+    @apply active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply bg-gradient-to-r from-secondary-500 to-secondary-400 text-white px-6 py-3 rounded-xl font-semibold;
+    @apply shadow-medium hover:shadow-hard transition-all duration-300 hover:scale-105;
+    @apply active:scale-95;
+  }
+
+  .btn-outline {
+    @apply border-2 border-primary-600 text-primary-700 px-6 py-3 rounded-xl font-semibold;
+    @apply hover:bg-primary-600 hover:text-white transition-all duration-300;
+  }
+}
+
+.scroll-smooth {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  @apply bg-primary-200 text-primary-900;
+}

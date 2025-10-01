@@ -1,0 +1,28 @@
+{
+  "name": "Cattle Market Karachi",
+  "short_name": "CMK",
+  "description": "Karachi's premier cattle market offering premium quality livestock and professional Palai services",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192x192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "shopping"],
+  "dir": "ltr",
+  "lang": "en-US",
+  "scope": "/"
+}
